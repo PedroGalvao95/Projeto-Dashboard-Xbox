@@ -1,0 +1,18 @@
+
+Criando um Dashboard de Vendas do Xbox com Excel
+
+Projeto do Bootcamp da DIO, para treinar habilidades com Excel e produção de Dashboards.
+
+Buscando maior insight e resultados que agreguem para a melhoria das vendas, foram formuladas as seguintes questões de negócios inerentes à base de dados fornecida:
+
+1 - Faturamento total, grafico de tipos de assinatura (anual, trimestral, mensal)
+
+2 - Variação de adesão de pacotes por mês
+
+3 - Impacto do uso de cupons
+
+4 - Tipo de assinatura mais frequente
+
+5 - Definir mês e tipo de assinatura para focar em promoções pontuais
+
+6 - Utilizar promoções pontuais para tirar os cupons vale a pena?
